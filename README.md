@@ -1,8 +1,8 @@
 # DSA Solutions in C++
 
-My own solutions from Amazon SDE Intern interview prep (NIT Patna '27).
-Every problem here was first taught fully, then solved — no copied code.
-Language: C++17. One file per problem, each with its own runnable tests.
+A collection of data structures and algorithms solutions implemented in C++17 by Ayush Raj (NIT Patna, Class of 2027). Each problem is contained in a separate file with runnable tests.
+
+The solutions are organized by topic and document the algorithmic approach and time complexity for each problem.
 
 ## How to run
 
@@ -14,33 +14,29 @@ Each file prints `OK` per test case and exits non-zero if any case fails.
 
 ## Contents
 
-### Sliding Window (taught 29–31 Oct 2026)
+### Sliding Window
 | # | Problem | Status |
 |---|---------|--------|
-| 01 | Longest Substring Without Repeating Characters | ✅ solved — sliding window + last-seen index, O(n). Remember the `"abba"` edge case: left never moves backwards. |
+| 01 | Longest Substring Without Repeating Characters | ✅ solved — sliding window + last-seen index, O(n). Note the `"abba"` edge case: left never moves backwards. |
 | 02 | Longest Substring with At Most K Distinct Characters | ✅ solved — sliding window + frequency map, O(n) |
 | 03 | Fruit Into Baskets | ✅ solved — same window with k = 2, O(n) |
-| 04 | Longest Repeating Character Replacement | ⏳ practice — mock pending, Step 1 approach first, no solution yet |
+| 04 | Longest Repeating Character Replacement | In progress — solution not yet added |
 
-### Trees (started 13 Nov 2026)
+### Trees
 | # | Problem | Status |
 |---|---------|--------|
-| 01 | Validate Binary Search Tree (LeetCode 98) | ✅ solved — DFS + bounds propagation, O(n). Trap to remember: parent-only checks pass [10,5,15,null,null,6,20]; bounds catch it. |
+| 01 | Validate Binary Search Tree (LeetCode 98) | ✅ solved — DFS + bounds propagation, O(n). Note: parent-only checks pass [10,5,15,null,null,6,20]; bounds catch it. |
 
-### Arrays & Sorting (started 13 Nov 2026)
+### Arrays & Sorting
 | # | Problem | Status |
 |---|---------|--------|
-| 01 | Max Chunks To Make Sorted II (LeetCode 768) | ✅ solved — sorting + frequency balance, O(n log n). The 769 max-so-far trick fails here because duplicates are allowed. |
+| 01 | Max Chunks To Make Sorted II (LeetCode 768) | ✅ solved — sorting + frequency balance, O(n log n). The max-so-far approach used for problem 769 does not apply here because duplicates are allowed. |
 
-### Dynamic Programming (started 13 Nov 2026)
+### Dynamic Programming
 | # | Problem | Status |
 |---|---------|--------|
-| 01 | Palindrome Partitioning II (LeetCode 132) | ✅ solved — palindrome table + minimum-cuts DP, O(n²). Trick to remember: dp[0] = −1 makes a fully-palindromic string give 0 cuts. |
+| 01 | Palindrome Partitioning II (LeetCode 132) | ✅ solved — palindrome table + minimum-cuts DP, O(n²). Note: dp[0] = −1 makes a fully-palindromic string give 0 cuts. |
 
-## Next (in prep-plan order)
-Two Pointers, more Trees and DP — taught fully first, then one mock, same as above.
+## Planned Topics
 
-## Prep plan
-`Amazon_Interview_Prep_Plan.md` — the full pattern order (arrays/hashmap,
-sliding window, two pointers, stack/queue, linked list, binary search,
-trees, heap, backtracking, graphs, DP) and the Leadership Principles stories.
+Additional problems are planned for two pointers, trees, and dynamic programming, followed by stacks and queues, linked lists, binary search, heaps, backtracking, and graphs.
